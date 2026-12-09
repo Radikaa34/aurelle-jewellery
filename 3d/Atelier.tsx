@@ -13,6 +13,7 @@ import {
   Vector3,
 } from "three";
 import { brilliantPlanes, buildFaces } from "@/lib/diamond";
+import { asset } from "@/lib/asset";
 import { lerp, smooth } from "@/lib/math";
 import { phases, view } from "./timeline";
 
@@ -129,7 +130,7 @@ export function CuttingGuides() {
 export function PolishingWheel() {
   const root = useRef<Group>(null);
   const disc = useRef<Group>(null);
-  const map = useTexture("/textures/polishing-lap.jpg", (t) => {
+  const map = useTexture(asset("/textures/polishing-lap.jpg"), (t) => {
     const tex = Array.isArray(t) ? t[0] : t;
     tex.colorSpace = SRGBColorSpace;
     tex.anisotropy = 8;
