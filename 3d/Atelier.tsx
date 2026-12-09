@@ -13,7 +13,7 @@ import {
   Vector3,
 } from "three";
 import { brilliantPlanes, buildFaces } from "@/lib/diamond";
-import { asset } from "@/lib/asset";
+import { asset } from "../lib/asset";
 import { lerp, smooth } from "@/lib/math";
 import { phases, view } from "./timeline";
 
